@@ -144,7 +144,7 @@ PGC_Lab/
 ## 👤 Author
 
 - **Soumya Patil**
-- GitHub Repository Owner: [@akshatha067]((https://github.com/soumyapatil-1))
+- GitHub Repository Owner: [@soumyapatil]((https://github.com/soumyapatil-1))
 - Department of Computer Science and Engineering (Artificial Intelligence)
 - Course: Parallel and GPU Computing (26ECAC304)
 ```
