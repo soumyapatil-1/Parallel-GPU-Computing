@@ -3,7 +3,7 @@
 **Course Title:** Parallel and Grid Computing (PGC)  
 **Experiment Title:** Performance Analysis of Matrix Multiplication using Sequential, OpenMP, MPI, and CUDA Paradigms in C and C++  
 **Author:** Akshatha M.  
-**Repository Owner:** `akshatha067`  
+**Repository Owner:** `soumya-1`  
 **Repository:** [PGC](https://github.com/akshatha067/PGC)  
 **Date:** December 2026
 
